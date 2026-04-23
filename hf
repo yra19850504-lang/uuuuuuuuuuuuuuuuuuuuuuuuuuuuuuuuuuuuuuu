@@ -1,0 +1,264 @@
+index.CSS
+
+body{
+  font-family: sans-serif;
+  background-color:#ffffff;
+ 
+}
+/*Зроби цей сайт красивим 😉*/
+.box{
+width: 550px;height: 120px;background-image: url(IMG_2339.jpeg);
+border-radius: 10px;
+   
+   background-size: cover;
+}
+
+.p{
+    color:#f4fc00;
+    
+}
+
+.Zipp{
+    width: 550px;
+    height: 100px;
+    border-radius:20px;
+    display: flex;
+   margin-top: 20px;
+}
+
+.KAJA{
+    background-image: url(IMG_2340.jpeg);
+    width: 100px;
+    height: 100px;
+    border-radius: 100px;
+    background-size: cover;
+}
+
+.fan{
+    margin-left: 110px;
+    width: 300px;
+    height: 20px;
+}
+
+.fox{
+    margin-left: 110px;
+   height: 20px;
+}
+
+.fama{
+width: 550px;
+height: 20px;
+    margin-left: 110px;
+    color:#a3a2a2 ;
+}
+
+.bottom1{
+    width: 275px;
+    height: 40px;
+    margin-top: 20px;
+    border-radius: 20px;
+    background-color: #ebebeb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.bottom2{
+    width: 275px;
+    height: 40px;
+    
+    border-radius: 20px;
+    background-color: #ebebeb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 280px;
+    margin-top: -42px;
+}
+
+.bottom3{
+    width: 550px;
+    height: 40px;
+    margin-top: 20px;
+    border-radius: 20px;
+    background-color: #ebebeb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.video{
+    margin-top: 15px;
+    width: 550px;
+    height: 860px;
+    background-image: url(IMG_2390.jpeg);
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.panel{
+    width: 5760px;
+    height: 50px;
+    position:fixed;
+    bottom: 0;
+    left: 0;
+    opacity: 0.97;
+    background-color: white;
+}
+
+.golo{
+    width: 108px;
+    height: 40px;
+    border-radius: 2px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.tube{
+   margin-left: 123px;
+   width: 108px;
+    height: 40px;
+    border-radius: 2px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -40px;
+}
+
+.you{
+    margin-left: 260px;
+   width: 40px;
+    height: 40px;
+    border-radius: 40px;
+    background-color: #ebebeb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -40px;
+}
+
+.subs{
+    margin-left: 330px;
+   width: 108px;
+    height: 40px;
+    border-radius: 2px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -40px;
+}
+
+.vu{
+     margin-left: 443px;
+   width: 108px;
+    height: 40px;
+    border-radius: 2px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -40px;
+}
+
+.oner{
+
+  background-color:#ffffff;
+ 
+}
+
+.samas{
+   margin-top: 30px; 
+}
+
+.sasasa{
+    margin-top: -20px;
+    margin-left: 150px;
+}
+
+footer{
+    background-color: #cfcfcf;
+    text-shadow: 0px 0px 12px #ACCEC3;
+}
+
+.novi{
+    border-radius: 7px;
+    color: white;
+    background-color: black;
+    width: 50px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    margin-left: 5px;
+}
+
+.popular{
+    border-radius: 7px;
+    width: 95px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -30px;
+    background-color: #ebebeb;
+    margin-left: 65px;
+}
+
+.stari{
+    border-radius: 7px;
+    width: 95px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -30px;
+    background-color: #ebebeb;
+    margin-left: 170px;
+}
+
+img{
+; display: block;    
+    width:184px; height: 300px}
+
+a{
+text-decoration: none;
+color: black}
+
+.video1{
+    width:575px;
+    display:flex;
+    margin-top: 5px;
+}
+
+.video2{
+    width:575px;
+    display:flex;
+}
+
+.video3{
+    width:575px;
+    display:flex;}
+    
+.pane{
+    width: 575px;
+    height: 50px;
+    background-image: url('IMG_2423.jpeg');
+    background-size: cover;
+    margin-bottom: -20px;
+    position: fixed;
+    bottom: 670px;
+    left: 0;
+}
+
+.uuupop{
+    margin-left: 410px;
+    margin-top: 27px;
+}
